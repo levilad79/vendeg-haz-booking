@@ -1,0 +1,12 @@
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/storage/framework/*
+/storage/logs/*
+.env
+.phpunit.result.cache
+homestead.yaml
+Homestead.json
+.idea
+.vscode
